@@ -1,6 +1,6 @@
 # Hi, I'm Irving 👋
 
-I'm a first-year BCA student from Goa, India, specializing in building secure, 
+I'm a second-year BCA student from Goa, India, specializing in building secure, 
 accessible, and efficient software.
 
 ### 🛠️ My Tech Stack
